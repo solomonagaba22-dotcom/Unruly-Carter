@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PitchIQ</string>
+    <string name="app_tagline">Soccer Match Predictor &amp; xG Analytics</string>
+    <string name="nav_fixtures">Predictions</string>
+    <string name="nav_lab">Matchup Lab</string>
+    <string name="nav_picks">My Picks</string>
+    <string name="disclaimer_note">Team ratings and fixtures are built-in simulation data. Predictions use a bivariate Poisson goal model for analytical exploration.</string>
+</resources>
+
